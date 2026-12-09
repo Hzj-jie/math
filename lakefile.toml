@@ -1,7 +1,7 @@
 name = "math"
 version = "0.1.0"
 keywords = ["math"]
-defaultTargets = ["math_problems"]
+defaultTargets = ["math_problems", "theorems"]
 
 [leanOptions]
 pp.unicode.fun = true # pretty-prints `fun a ↦ b`
@@ -17,3 +17,7 @@ rev = "v4.36.0"
 [[lean_lib]]
 name = "math_problems"
 globs = ["math_problems.+"]
+
+[[lean_lib]]
+name = "theorems"
+globs = ["theorems.+"]
